@@ -38,7 +38,7 @@ BRT = dt.timezone(dt.timedelta(hours=-3))
 PROFILE = {
     "name": "Renato Matos",
     "role": "Full Stack Software Engineer",
-    "tagline": "Backend-focused · integrations, async events & APIs",
+    "tagline": "Backend-focused · integrations, APIs & LLM apps (RAG)",
     "company": "SEIDOR Brasil",
     "position": "SAP ABAP Developer",
     "graduation": "Dec 2026",
@@ -46,13 +46,13 @@ PROFILE = {
 }
 
 STACK = ["Java", "Spring Boot", "React", "Next.js", "Node.js", "TypeScript", "ABAP",
-         "Python", "Azure", "Dart", "Flutter", "MySQL", "Docker"]
+         "Python", "Azure", "Dart", "Flutter", "MySQL", "Docker", "RAG"]
 
 # repo -> (description override or None, language override or None)
 FEATURED = {
+    "estuda-ia": ("RAG study assistant that cites its sources. Hybrid search + reranking in the browser, evaluated on Enem exams.", None),
     "Carona-ti": ("Carpool system for PUC Minas. Spring Boot API with JWT auth, RabbitMQ, WebSockets and MySQL.", "Java"),
     "delivery-app": ("Microservices delivery platform + Flutter app, with async events on Azure Service Bus & Functions.", None),
-    "nfse-builder": ("Python automation that generates ABAP classes for NFS-e fiscal integrations.", None),
 }
 
 LINKS = {
@@ -80,7 +80,7 @@ ICON_FILES = {
     "Next.js": "nextjs", "Node.js": "nodejs", "TypeScript": "typescript", "TSX": "typescript",
     "ABAP": "sap", "Python": "python", "Azure": "azure", "Dart": "dart", "Flutter": "flutter",
     "MySQL": "mysql", "JavaScript": "javascript", "JSX": "javascript", "C": "c",
-    "HTML": "html5", "CSS": "css3", "Docker": "docker",
+    "HTML": "html5", "CSS": "css3", "Docker": "docker", "RAG": "rag",
 }
 
 SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"

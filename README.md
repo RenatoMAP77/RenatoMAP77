@@ -11,9 +11,9 @@
 <a href="https://www.linkedin.com/in/renato-matos-alves-penna-646108276/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/bento-btn-linkedin-dark.svg"><img alt="LinkedIn" src="./profile/bento-btn-linkedin-light.svg"></picture></a>&nbsp;
 <a href="mailto:renatomapbusiness@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/bento-btn-email-dark.svg"><img alt="Email" src="./profile/bento-btn-email-light.svg"></picture></a>
 
-<a href="https://github.com/RenatoMAP77/Carona-ti"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/bento-project-1-dark.svg"><img alt="Carona-ti" src="./profile/bento-project-1-light.svg"></picture></a>
-<a href="https://github.com/RenatoMAP77/delivery-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/bento-project-2-dark.svg"><img alt="delivery-app" src="./profile/bento-project-2-light.svg"></picture></a>
-<a href="https://github.com/RenatoMAP77/nfse-builder"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/bento-project-3-dark.svg"><img alt="nfse-builder" src="./profile/bento-project-3-light.svg"></picture></a>
+<a href="https://github.com/RenatoMAP77/estuda-ia"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/bento-project-1-dark.svg"><img alt="estuda-ia" src="./profile/bento-project-1-light.svg"></picture></a>
+<a href="https://github.com/RenatoMAP77/Carona-ti"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/bento-project-2-dark.svg"><img alt="Carona-ti" src="./profile/bento-project-2-light.svg"></picture></a>
+<a href="https://github.com/RenatoMAP77/delivery-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/bento-project-3-dark.svg"><img alt="delivery-app" src="./profile/bento-project-3-light.svg"></picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=34D399&center=true&vCenter=true&width=435&lines=//Thanks+for+visiting!;//Come+back+soon!">
